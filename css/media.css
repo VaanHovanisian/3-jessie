@@ -1,0 +1,32 @@
+@media (min-width: 768px) {
+  .nav {
+    position: static;
+    background-color: transparent;
+  }
+  .nav__list {
+    flex-direction: row;
+  }
+  .nav__link {
+    font-size: 16px;
+    color: #fff;
+  }
+  .burger {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero__container {
+    flex-direction: row;
+    align-items: end;
+  }
+
+  .hero__left,
+  .hero__right {
+    width: 50%;
+  }
+
+  .hero__level {
+    margin-top: 50%;
+  }
+}
